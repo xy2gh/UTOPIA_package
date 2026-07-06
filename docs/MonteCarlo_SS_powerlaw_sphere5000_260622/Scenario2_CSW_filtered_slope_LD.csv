@@ -1,0 +1,2 @@
+Compartment,RunID,slope,intercept,r_squared,RMSE,sizes_used,MPdensity_kg_m3,FI,t_half_deg_free,t_frag_gen_FreeSurfaceWater
+Combined_Sediment_Coast_Sediment_Ocean,789,-2.0496943648381545,-1.1452104179692162,0.8339489431895515,0.74678324978934,"[0.5, 5, 50]",969.6046429153062,0.9993503004722002,7161.276404767375,341.54811692317634

@@ -1,0 +1,2 @@
+Compartment,RunID,slope,intercept,r_squared,RMSE,sizes_used,MPdensity_kg_m3,FI,t_half_deg_free,t_frag_gen_FreeSurfaceWater
+Combined_Sediment_Freshwater,789,-3.334783621915934,-1.174582297298912,0.9922052428840099,0.24133625277225806,"[0.5, 5, 50]",969.6046429153062,0.9993503004722002,7161.276404767375,341.54811692317634
